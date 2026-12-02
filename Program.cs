@@ -35,7 +35,7 @@ namespace CSharpBank
             }
         }
 
-        // ---------- registration & login ----------
+  
 
         static void RegisterFlow()
         {
@@ -86,7 +86,7 @@ namespace CSharpBank
             Console.WriteLine("Too many failed attempts.");
         }
 
-        // ---------- menus ----------
+       
 
         static void ClientMenu(Customer user)
         {
@@ -150,7 +150,6 @@ namespace CSharpBank
             }
         }
 
-        // ---------- operations ----------
 
         static void ShowBalance(Customer user)
         {
@@ -286,7 +285,7 @@ namespace CSharpBank
             }
         }
 
-        // ---------- debit card ----------
+        
 
         static void OrderCardFlow(Customer user)
         {
@@ -343,7 +342,7 @@ namespace CSharpBank
             }
         }
 
-        // ---------- input helpers ----------
+      
 
         static string Ask(string prompt)
         {
@@ -364,7 +363,7 @@ namespace CSharpBank
             return true;
         }
 
-        // Reads the password and shows * for every character typed
+        
         static string ReadPassword(string prompt)
         {
             Console.Write(prompt);
@@ -372,8 +371,7 @@ namespace CSharpBank
 
             while (true)
             {
-                var key = Console.ReadKey(intercept: true);   // intercept = don't show the real key
-
+                var key = Console.ReadKey(intercept: true);   
                 if (key.Key == ConsoleKey.Enter)
                 {
                     Console.WriteLine();
@@ -385,7 +383,7 @@ namespace CSharpBank
                     if (sb.Length > 0)
                     {
                         sb.Length--;
-                        Console.Write("\b \b");   // remove the last * from the screen
+                        Console.Write("\b \b");   
                     }
                 }
                 else if (!char.IsControl(key.KeyChar))
